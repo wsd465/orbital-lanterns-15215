@@ -1,0 +1,52 @@
+﻿path,source / author,production / modifications,version,rights,sha256
+.gitattributes,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da
+acceptance.csv,wsd465 · 自制 / AI 辅助,按实测资料编表,1.0.0,SOURCES.md,ef9eab1dcce24d34a666d5add881c0791c1596b07b4b314a4cf7753b63373fde
+agent/play.md,wsd465 · 自制 / AI 辅助,需求、说明或核对记录,1.0.0,SOURCES.md,69c646471c577d006dc7bf110c195fc9e1771511fa9132eed6fd1e8d2564f28f
+assets/level.js,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,90bac3f09c58a20266ea0bcc7423dac48b55e9aacbde9e7089285cbc20d35098
+brief/task.md,wsd465 · 自制 / AI 辅助,需求、说明或核对记录,1.0.0,SOURCES.md,cf15baf12f3a6bee19e8e1da2d0612b52e22dad3535a87cd55313e1d886f4241
+evidence/after-action.png,wsd465 · 自制 / AI 辅助,实机截取或差异计算,1.0.0,SOURCES.md,784a9aa282d646b4ee0272a6b2321b52a0e700c172d0b1f9332429b2e7dcff25
+evidence/before-action.png,wsd465 · 自制 / AI 辅助,实机截取或差异计算,1.0.0,SOURCES.md,634224b06bfb59ba0b263d9cbc7610be20ca761a2d3f1a110c7ad1fde6bbe3e6
+evidence/changes.md,wsd465 · 自制 / AI 辅助,需求、说明或核对记录,1.0.0,SOURCES.md,11813ad68b17b090f559f321184a286409240f433da6667084be0644da20ebf4
+evidence/final.png,wsd465 · 自制 / AI 辅助,实机截取或差异计算,1.0.0,SOURCES.md,5f38dc9f9010f1a90e40209b786e1d805e7f823bbe8d27191570e3bc3a3ee21b
+evidence/lost.png,wsd465 · 自制 / AI 辅助,实机截取或差异计算,1.0.0,SOURCES.md,8278f75870f7c894f1b9e161cc83faee05d80831ecc4ae6408e220f7f0545720
+evidence/mistake.png,wsd465 · 自制 / AI 辅助,实机截取或差异计算,1.0.0,SOURCES.md,a2b3d00090d702140e4e74d4788cd5cbdd095afe48af2be710f5582ca2e44b1b
+evidence/near.png,wsd465 · 自制 / AI 辅助,实机截取或差异计算,1.0.0,SOURCES.md,964f9412131300a15e718cfc9a6b029550d347b9b04c65e04bb3b28658d6dc89
+evidence/negative.json,wsd465 · 自制 / AI 辅助,结构化测试或模拟数据,1.0.0,SOURCES.md,158f622ebabd79bcf23357b95dee5381ddc5ee5848f05aa20215aea5da24e83f
+evidence/play.json,wsd465 · 自制 / AI 辅助,结构化测试或模拟数据,1.0.0,SOURCES.md,4e2c73d9bf7420382c13efcc5d4ba905fea36f8464727b43f7fcd75b3a43457d
+evidence/reference.json,wsd465 · 自制 / AI 辅助,结构化测试或模拟数据,1.0.0,SOURCES.md,84e9acdfb358d4b2a1bf33a9d366bc3339e61981ad2a3b8b892b6bea98bb509b
+evidence/run.mp4,wsd465 · 自制 / AI 辅助,实机取帧编码,1.0.0,SOURCES.md,af77b796684c2c0ef60d14631ed9b8e3ad7f2e10af78c9befd258b54c55415be
+evidence/snapshots.json,wsd465 · 自制 / AI 辅助,结构化测试或模拟数据,1.0.0,SOURCES.md,da68ef793f1e1a4b40298b8600f2523dc91842e5e44e37c063000ffa01c262d1
+evidence/start.png,wsd465 · 自制 / AI 辅助,实机截取或差异计算,1.0.0,SOURCES.md,e9fab01c206d77b22c86b061f1717d2f661041ac9225ae0f9ac183d8a3bee0ef
+evidence/starter.json,wsd465 · 自制 / AI 辅助,结构化测试或模拟数据,1.0.0,SOURCES.md,4985fe6c7ebef09628cdee286cb4eac33d53c4fcfc4fe5de865c5d7ab9db22da
+evidence/starter.png,wsd465 · 自制 / AI 辅助,实机截取或差异计算,1.0.0,SOURCES.md,3bf9ee96a712c8658e16229d3e50d85a18e5d30630507e671f85deee400ea20c
+evidence/transforms.json,wsd465 · 自制 / AI 辅助,结构化测试或模拟数据,1.0.0,SOURCES.md,6f06ffb1da2df330d2eedd78b92eac523eefcddfce854c2ec2b0629107a90529
+evidence/v0.png,wsd465 · 自制 / AI 辅助,实机截取或差异计算,1.0.0,SOURCES.md,72413deb5c9eda03e4c2547301c8e0a3f35eedc8c479d2be7474e0ee1a332b19
+evidence/win.png,wsd465 · 自制 / AI 辅助,实机截取或差异计算,1.0.0,SOURCES.md,003593bf84ad68dc97c840a963518d06c36638b0345ab98f6f3f7cd34c8fc478
+evidence/window-1280.png,wsd465 · 自制 / AI 辅助,实机截取或差异计算,1.0.0,SOURCES.md,8eeebb05dd38602f6bb13af533697b3089c544220439da90fedd028a5e96b9c6
+evidence/window-1366.png,wsd465 · 自制 / AI 辅助,实机截取或差异计算,1.0.0,SOURCES.md,66daef935ff056d621934d4586b5a95d93eb1f1dd12c1563cb7f2c1332858ec6
+licenses/Three.txt,https://registry.npmjs.org/three/-/three-0.180.0.tgz,发行文件或许可原文,0.180.0,MIT / licenses,bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601
+playtest/play.md,wsd465 · 自制 / AI 辅助,需求、说明或核对记录,1.0.0,SOURCES.md,69c646471c577d006dc7bf110c195fc9e1771511fa9132eed6fd1e8d2564f28f
+playtest/rubric.csv,wsd465 · 自制 / AI 辅助,按实测资料编表,1.0.0,SOURCES.md,8f1388a84f0b08d321f506d7596fba81ae12219842469b741c980fbdc1b559f8
+playtest.md,wsd465 · 自制 / AI 辅助,需求、说明或核对记录,1.0.0,SOURCES.md,69c646471c577d006dc7bf110c195fc9e1771511fa9132eed6fd1e8d2564f28f
+README.md,wsd465 · 自制 / AI 辅助,需求、说明或核对记录,1.0.0,SOURCES.md,dfc0025553f733afd447c2402541ceed2cabd99f9282840728c220594ada6efb
+reference/common.js,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,8bb6d13dc531844787e6880045010003227a308aa591db4d69ae88467ddc3f48
+reference/index.html,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,1b4ca31e580251bc7b0bec3eef84a244d6361c6edb771972ce7d47ec4980894e
+reference/model.js,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,6eda258fdd358b8046552efab8dd86d91e94ae61b40671117c648579448a71be
+reference/shell.css,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,70ab11e454ddb1f1ca632974091940a09846a052d790e1086b5638395e4ed606
+reference/view.mjs,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,dc5a76a00ff6928fd453c10b9684d94d95d76fc0990da6c9adce1f9cc3f29873
+rubric.csv,wsd465 · 自制 / AI 辅助,按实测资料编表,1.0.0,SOURCES.md,24c412c93ed4071f7f512040db438880d0e1a76eb39bc821390a3d9160d5053a
+SOURCES.md,wsd465 · 自制 / AI 辅助,需求、说明或核对记录,1.0.0,SOURCES.md,c11d3cb672f6c1d4fcb4fb172de1d5f17aa90eba55d13001ff18dd4359df421a
+starter/common.js,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,8bb6d13dc531844787e6880045010003227a308aa591db4d69ae88467ddc3f48
+starter/index.html,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,75a31d501dcde5b7277b4535e4bf1c6b013aa52fb8445873876ae7e02dd42b58
+starter/model.js,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,0fac6e07dcc692ebfa2743d945cb84331e38d813bef3ba13518666cdfc116c99
+starter/shell.css,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,70ab11e454ddb1f1ca632974091940a09846a052d790e1086b5638395e4ed606
+starter/view.mjs,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,dc5a76a00ff6928fd453c10b9684d94d95d76fc0990da6c9adce1f9cc3f29873
+tests/cases.json,wsd465 · 自制 / AI 辅助,结构化测试或模拟数据,1.0.0,SOURCES.md,9088874a7679a878fc4e32e3859f0677bd2b3300a72b843e51b162b5782287cc
+tests/failure.json,wsd465 · 自制 / AI 辅助,结构化测试或模拟数据,1.0.0,SOURCES.md,544a12e658f01681a146ae905ab31e08233b6744644a43b3d05e6791b1a4d12e
+tests/index.html,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,921368f470da39519f7994e9cecbc75e846a53c0cbda7d17dc601b87e59e8a19
+tests/judge.js,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,a5b8ea5ad7e707b06d97bebf0a938a6c0368c183815e9f9b36fd3b65037085c0
+tests/success.json,wsd465 · 自制 / AI 辅助,结构化测试或模拟数据,1.0.0,SOURCES.md,15f110b993ca07875a2077acd656d01915a40c1b919a142ac470c8ddcdc5936c
+tests/verify.cjs,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,8ae6d41a404c57dece19e92258196262070026a709c139ea758d9df9297d36b0
+tools/student.py,wsd465 · 自制 / AI 辅助,编写源码或配置,1.0.0,SOURCES.md,3dd622d6c877413f662564c0ca8bb8f2079142dae20350dee2878354fc52170b
+vendor/three.core.mjs,https://registry.npmjs.org/three/-/three-0.180.0.tgz,扩展名及模块导入调整为 mjs,0.180.0,MIT / licenses,eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20
+vendor/three.module.mjs,https://registry.npmjs.org/three/-/three-0.180.0.tgz,扩展名及模块导入调整为 mjs,0.180.0,MIT / licenses,7e9259924d6b99cf033354d2878f946c8ab9560e84e908fcbe66e143269ffe7d

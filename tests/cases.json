@@ -1,0 +1,307 @@
+[
+ {
+  "id": "R1.start",
+  "inputs": [
+   "ranked"
+  ],
+  "expected": {
+   "score": 0,
+   "frame": 0,
+   "z": 0,
+   "route": ""
+  },
+  "photo": "start"
+ },
+ {
+  "id": "R2.locked",
+  "inputs": [
+   "high",
+   "dock"
+  ],
+  "expected": {
+   "route": "",
+   "z": 0
+  },
+  "photo": ""
+ },
+ {
+  "id": "R2.near",
+  "inputs": [
+   {
+    "aim": [
+     940,
+     194
+    ]
+   }
+  ],
+  "expected": {
+   "targets.0.hp": 0,
+   "targets.1.hp": 1,
+   "score": 10,
+   "shots": 1
+  },
+  "photo": "near"
+ },
+ {
+  "id": "R2.cooldown",
+  "inputs": [
+   "fire",
+   {
+    "wait": 19,
+    "keys": []
+   },
+   "fire"
+  ],
+  "expected": {
+   "shots": 1,
+   "cool": 1
+  },
+  "photo": ""
+ },
+ {
+  "id": "R2.next",
+  "inputs": [
+   {
+    "wait": 1,
+    "keys": []
+   },
+   "fire"
+  ],
+  "expected": {
+   "shots": 2,
+   "score": 20,
+   "targets.1.hp": 0
+  },
+  "photo": ""
+ },
+ {
+  "id": "R3.choose",
+  "inputs": [
+   "low",
+   "high"
+  ],
+  "expected": {
+   "route": "low",
+   "z": 0
+  },
+  "photo": ""
+ },
+ {
+  "id": "R3.low",
+  "inputs": [
+   {
+    "wait": 20,
+    "keys": []
+   },
+   {
+    "aim": [
+     815,
+     304
+    ]
+   }
+  ],
+  "expected": {
+   "phase": "won",
+   "score": 60,
+   "route": "low"
+  },
+  "photo": "win"
+ },
+ {
+  "id": "R3.exclusive",
+  "inputs": [
+   "high",
+   "fire",
+   {
+    "wait": 99,
+    "keys": []
+   }
+  ],
+  "expected": {
+   "score": 60,
+   "route": "low",
+   "phase": "won"
+  },
+  "photo": ""
+ },
+ {
+  "id": "R2.miss",
+  "inputs": [
+   "ranked",
+   {
+    "aim": [
+     940,
+     30
+    ]
+   }
+  ],
+  "expected": {
+   "shots": 1,
+   "score": 0,
+   "targets.0.hp": 1
+  },
+  "photo": "mistake"
+ },
+ {
+  "id": "R3.pause",
+  "inputs": [
+   "pause",
+   {
+    "wait": 99,
+    "keys": []
+   },
+   "fire"
+  ],
+  "expected": {
+   "frame": 0,
+   "shots": 1
+  },
+  "photo": ""
+ },
+ {
+  "id": "R3.resume",
+  "inputs": [
+   "pause",
+   {
+    "wait": 1,
+    "keys": []
+   }
+  ],
+  "expected": {
+   "frame": 1
+  },
+  "photo": ""
+ },
+ {
+  "id": "R3.failure",
+  "inputs": [
+   {
+    "wait": 1799,
+    "keys": []
+   }
+  ],
+  "expected": {
+   "phase": "lost"
+  },
+  "photo": "lost"
+ },
+ {
+  "id": "R3.retry0",
+  "inputs": [
+   "retry"
+  ],
+  "expected": {
+   "frame": 0,
+   "x": 260,
+   "score": 0,
+   "phase": "play",
+   "shots": 0
+  },
+  "photo": ""
+ },
+ {
+  "id": "R3.retry1",
+  "inputs": [
+   {
+    "wait": 1800,
+    "keys": []
+   },
+   "retry"
+  ],
+  "expected": {
+   "frame": 0,
+   "x": 260,
+   "score": 0,
+   "phase": "play",
+   "shots": 0
+  },
+  "photo": ""
+ },
+ {
+  "id": "R3.before",
+  "inputs": [
+   "ranked",
+   "ranked",
+   "fire",
+   {
+    "wait": 20,
+    "keys": []
+   },
+   "fire",
+   "high",
+   "low",
+   "dock"
+  ],
+  "expected": {
+   "score": 20,
+   "route": "high",
+   "z": 0
+  },
+  "photo": "before-action"
+ },
+ {
+  "id": "R3.layer",
+  "inputs": [
+   {
+    "wait": 20,
+    "keys": []
+   },
+   {
+    "aim": [
+     820,
+     97
+    ]
+   }
+  ],
+  "expected": {
+   "score": 20,
+   "targets.3.hp": 1
+  },
+  "photo": ""
+ },
+ {
+  "id": "R3.after",
+  "inputs": [
+   {
+    "wait": 60,
+    "keys": [
+     "right"
+    ]
+   },
+   "dock"
+  ],
+  "expected": {
+   "x": 500,
+   "z": 1,
+   "route": "high"
+  },
+  "photo": "after-action"
+ },
+ {
+  "id": "R3.high",
+  "inputs": [
+   {
+    "aim": [
+     820,
+     97
+    ]
+   },
+   {
+    "wait": 20,
+    "keys": []
+   },
+   {
+    "aim": [
+     910,
+     106
+    ]
+   }
+  ],
+  "expected": {
+   "phase": "won",
+   "score": 120,
+   "route": "high"
+  },
+  "photo": "final"
+ }
+]

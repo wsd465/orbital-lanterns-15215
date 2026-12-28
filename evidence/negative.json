@@ -1,0 +1,2329 @@
+{
+  "target": "reference",
+  "bad": true,
+  "version": "ORBITAL LANTERNS 1.0.0",
+  "checks": [
+    {
+      "id": "R1.start",
+      "inputs": [
+        "ranked"
+      ],
+      "expected": {
+        "score": 0,
+        "frame": 0,
+        "z": 0,
+        "route": ""
+      },
+      "photo": "start",
+      "step": 1,
+      "frame": 0,
+      "actual": {
+        "score": 0,
+        "frame": 0,
+        "z": 0,
+        "route": ""
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "mode"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R2.locked",
+      "inputs": [
+        "high",
+        "dock"
+      ],
+      "expected": {
+        "route": "",
+        "z": 0
+      },
+      "photo": "",
+      "step": 3,
+      "frame": 0,
+      "actual": {
+        "route": "",
+        "z": 0
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "请移到中央圆台",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R2.near",
+      "inputs": [
+        {
+          "aim": [
+            940,
+            194
+          ]
+        }
+      ],
+      "expected": {
+        "targets.0.hp": 0,
+        "targets.1.hp": 1,
+        "score": 11,
+        "shots": 1
+      },
+      "photo": "near",
+      "step": 4,
+      "frame": 0,
+      "actual": {
+        "targets.0.hp": 0,
+        "targets.1.hp": 1,
+        "score": 10,
+        "shots": 1
+      },
+      "ok": false,
+      "fields": [
+        "score"
+      ],
+      "changes": [
+        "aim",
+        "cool",
+        "shots",
+        "note",
+        "score",
+        "beam",
+        "last",
+        "targets"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          940,
+          194
+        ],
+        "cool": 20,
+        "shots": 1,
+        "route": "",
+        "note": "已拦截最近目标",
+        "score": 10,
+        "reason": "",
+        "first": "",
+        "beam": 10,
+        "last": [
+          548,
+          194
+        ],
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R2.cooldown",
+      "inputs": [
+        "fire",
+        {
+          "wait": 19,
+          "keys": []
+        },
+        "fire"
+      ],
+      "expected": {
+        "shots": 1,
+        "cool": 1
+      },
+      "photo": "",
+      "step": 7,
+      "frame": 19,
+      "actual": {
+        "shots": 1,
+        "cool": 1
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "frame",
+        "cool",
+        "note",
+        "beam",
+        "targets"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 19,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          940,
+          194
+        ],
+        "cool": 1,
+        "shots": 1,
+        "route": "",
+        "note": "炮口冷却中",
+        "score": 10,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": [
+          548,
+          194
+        ],
+        "targets": [
+          {
+            "x": 574,
+            "y": 201.27315070621577,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 737,
+            "y": 203.26883998949447,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 314.89500987190803,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 109.08683009192039,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 118.7967865383659,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R2.next",
+      "inputs": [
+        {
+          "wait": 1,
+          "keys": []
+        },
+        "fire"
+      ],
+      "expected": {
+        "shots": 2,
+        "score": 20,
+        "targets.1.hp": 0
+      },
+      "photo": "",
+      "step": 9,
+      "frame": 20,
+      "actual": {
+        "shots": 2,
+        "score": 20,
+        "targets.1.hp": 0
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "frame",
+        "cool",
+        "shots",
+        "note",
+        "score",
+        "beam",
+        "last",
+        "targets"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 20,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          940,
+          194
+        ],
+        "cool": 20,
+        "shots": 2,
+        "route": "",
+        "note": "金标清除，按 1 或 2 锁定支路",
+        "score": 20,
+        "reason": "",
+        "first": "",
+        "beam": 10,
+        "last": [
+          712.8170662471273,
+          194
+        ],
+        "targets": [
+          {
+            "x": 574,
+            "y": 201.60626454822602,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 737,
+            "y": 203.54912116920553,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 815,
+            "y": 315.1112844631632,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 109.23047590926033,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 118.86207687635384,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.choose",
+      "inputs": [
+        "low",
+        "high"
+      ],
+      "expected": {
+        "route": "low",
+        "z": 0
+      },
+      "photo": "",
+      "step": 11,
+      "frame": 20,
+      "actual": {
+        "route": "low",
+        "z": 0
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "route",
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 20,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          940,
+          194
+        ],
+        "cool": 20,
+        "shots": 2,
+        "route": "low",
+        "note": "只能领取一条支路的奖励",
+        "score": 20,
+        "reason": "",
+        "first": "",
+        "beam": 10,
+        "last": [
+          712.8170662471273,
+          194
+        ],
+        "targets": [
+          {
+            "x": 574,
+            "y": 201.60626454822602,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 737,
+            "y": 203.54912116920553,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 815,
+            "y": 315.1112844631632,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 109.23047590926033,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 118.86207687635384,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.low",
+      "inputs": [
+        {
+          "wait": 20,
+          "keys": []
+        },
+        {
+          "aim": [
+            815,
+            304
+          ]
+        }
+      ],
+      "expected": {
+        "phase": "won",
+        "score": 60,
+        "route": "low"
+      },
+      "photo": "win",
+      "step": 13,
+      "frame": 40,
+      "actual": {
+        "phase": "won",
+        "score": 60,
+        "route": "low"
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "phase",
+        "frame",
+        "aim",
+        "shots",
+        "score",
+        "reason",
+        "last",
+        "targets"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "won",
+        "frame": 40,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          815,
+          304
+        ],
+        "cool": 20,
+        "shots": 3,
+        "route": "low",
+        "note": "只能领取一条支路的奖励",
+        "score": 60,
+        "reason": "下层奖励 30",
+        "first": "",
+        "beam": 10,
+        "last": [
+          795.2236648615885,
+          300.08036600860316
+        ],
+        "targets": [
+          {
+            "x": 574,
+            "y": 206.33680005162262,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 737,
+            "y": 206.90526888348865,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 815,
+            "y": 316.95924536990094,
+            "z": 0,
+            "kind": "low",
+            "hp": 0
+          },
+          {
+            "x": 820,
+            "y": 109.4965776386789,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 117.53571079223389,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.exclusive",
+      "inputs": [
+        "high",
+        "fire",
+        {
+          "wait": 99,
+          "keys": []
+        }
+      ],
+      "expected": {
+        "score": 60,
+        "route": "low",
+        "phase": "won"
+      },
+      "photo": "",
+      "step": 16,
+      "frame": 40,
+      "actual": {
+        "score": 60,
+        "route": "low",
+        "phase": "won"
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [],
+      "state": {
+        "mode": "ranked",
+        "phase": "won",
+        "frame": 40,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          815,
+          304
+        ],
+        "cool": 20,
+        "shots": 3,
+        "route": "low",
+        "note": "只能领取一条支路的奖励",
+        "score": 60,
+        "reason": "下层奖励 30",
+        "first": "",
+        "beam": 10,
+        "last": [
+          795.2236648615885,
+          300.08036600860316
+        ],
+        "targets": [
+          {
+            "x": 574,
+            "y": 206.33680005162262,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 737,
+            "y": 206.90526888348865,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 815,
+            "y": 316.95924536990094,
+            "z": 0,
+            "kind": "low",
+            "hp": 0
+          },
+          {
+            "x": 820,
+            "y": 109.4965776386789,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 117.53571079223389,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R2.miss",
+      "inputs": [
+        "ranked",
+        {
+          "aim": [
+            940,
+            30
+          ]
+        }
+      ],
+      "expected": {
+        "shots": 1,
+        "score": 0,
+        "targets.0.hp": 1
+      },
+      "photo": "mistake",
+      "step": 18,
+      "frame": 0,
+      "actual": {
+        "shots": 1,
+        "score": 0,
+        "targets.0.hp": 1
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "phase",
+        "frame",
+        "aim",
+        "shots",
+        "route",
+        "note",
+        "score",
+        "reason",
+        "last",
+        "targets"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          940,
+          30
+        ],
+        "cool": 20,
+        "shots": 1,
+        "route": "",
+        "note": "未命中本层目标",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 10,
+        "last": [
+          1329.3398835422358,
+          -63.899618971950986
+        ],
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.pause",
+      "inputs": [
+        "pause",
+        {
+          "wait": 99,
+          "keys": []
+        },
+        "fire"
+      ],
+      "expected": {
+        "frame": 0,
+        "shots": 1
+      },
+      "photo": "",
+      "step": 21,
+      "frame": 0,
+      "actual": {
+        "frame": 0,
+        "shots": 1
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "phase"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "paused",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          940,
+          30
+        ],
+        "cool": 20,
+        "shots": 1,
+        "route": "",
+        "note": "未命中本层目标",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 10,
+        "last": [
+          1329.3398835422358,
+          -63.899618971950986
+        ],
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.resume",
+      "inputs": [
+        "pause",
+        {
+          "wait": 1,
+          "keys": []
+        }
+      ],
+      "expected": {
+        "frame": 1
+      },
+      "photo": "",
+      "step": 23,
+      "frame": 1,
+      "actual": {
+        "frame": 1
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "phase",
+        "frame",
+        "cool",
+        "beam",
+        "targets"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 1,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          940,
+          30
+        ],
+        "cool": 19,
+        "shots": 1,
+        "route": "",
+        "note": "未命中本层目标",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 9,
+        "last": [
+          1329.3398835422358,
+          -63.899618971950986
+        ],
+        "targets": [
+          {
+            "x": 574,
+            "y": 194.40618388180923,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 196.97952756535952,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 309.4340868873219,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 104.67200631333952,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 115.60406705806024,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.failure",
+      "inputs": [
+        {
+          "wait": 1799,
+          "keys": []
+        }
+      ],
+      "expected": {
+        "phase": "lost"
+      },
+      "photo": "lost",
+      "step": 24,
+      "frame": 1800,
+      "actual": {
+        "phase": "lost"
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "phase",
+        "frame",
+        "cool",
+        "reason",
+        "beam",
+        "targets"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "lost",
+        "frame": 1800,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          940,
+          30
+        ],
+        "cool": 0,
+        "shots": 1,
+        "route": "",
+        "note": "未命中本层目标",
+        "score": 0,
+        "reason": "航道关闭",
+        "first": "",
+        "beam": 0,
+        "last": [
+          1329.3398835422358,
+          -63.899618971950986
+        ],
+        "targets": [
+          {
+            "x": 574,
+            "y": 190.17478624775043,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 192.71939926705215,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 305.3150657964071,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 100.85830480238948,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 112.2477253714854,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.retry0",
+      "inputs": [
+        "retry"
+      ],
+      "expected": {
+        "frame": 0,
+        "x": 260,
+        "score": 0,
+        "phase": "play",
+        "shots": 0
+      },
+      "photo": "",
+      "step": 25,
+      "frame": 0,
+      "actual": {
+        "frame": 0,
+        "x": 260,
+        "score": 0,
+        "phase": "play",
+        "shots": 0
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "phase",
+        "frame",
+        "aim",
+        "shots",
+        "note",
+        "reason",
+        "last",
+        "targets"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.retry1",
+      "inputs": [
+        {
+          "wait": 1800,
+          "keys": []
+        },
+        "retry"
+      ],
+      "expected": {
+        "frame": 0,
+        "x": 260,
+        "score": 0,
+        "phase": "play",
+        "shots": 0
+      },
+      "photo": "",
+      "step": 27,
+      "frame": 0,
+      "actual": {
+        "frame": 0,
+        "x": 260,
+        "score": 0,
+        "phase": "play",
+        "shots": 0
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.before",
+      "inputs": [
+        "ranked",
+        "ranked",
+        "fire",
+        {
+          "wait": 20,
+          "keys": []
+        },
+        "fire",
+        "high",
+        "low",
+        "dock"
+      ],
+      "expected": {
+        "score": 20,
+        "route": "high",
+        "z": 0
+      },
+      "photo": "before-action",
+      "step": 35,
+      "frame": 20,
+      "actual": {
+        "score": 20,
+        "route": "high",
+        "z": 0
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "frame",
+        "cool",
+        "shots",
+        "route",
+        "note",
+        "score",
+        "beam",
+        "last",
+        "targets"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 20,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 20,
+        "shots": 2,
+        "route": "high",
+        "note": "请移到中央圆台",
+        "score": 20,
+        "reason": "",
+        "first": "",
+        "beam": 10,
+        "last": [
+          712.8170662471273,
+          194
+        ],
+        "targets": [
+          {
+            "x": 574,
+            "y": 201.60626454822602,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 737,
+            "y": 203.54912116920553,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 815,
+            "y": 315.1112844631632,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 109.23047590926033,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 118.86207687635384,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.layer",
+      "inputs": [
+        {
+          "wait": 20,
+          "keys": []
+        },
+        {
+          "aim": [
+            820,
+            97
+          ]
+        }
+      ],
+      "expected": {
+        "score": 20,
+        "targets.3.hp": 1
+      },
+      "photo": "",
+      "step": 37,
+      "frame": 40,
+      "actual": {
+        "score": 20,
+        "targets.3.hp": 1
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "frame",
+        "aim",
+        "shots",
+        "note",
+        "last",
+        "targets"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 40,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          820,
+          97
+        ],
+        "cool": 20,
+        "shots": 3,
+        "route": "high",
+        "note": "未命中本层目标",
+        "score": 20,
+        "reason": "",
+        "first": "",
+        "beam": 10,
+        "last": [
+          1343.8605282209003,
+          6.25987279030835
+        ],
+        "targets": [
+          {
+            "x": 574,
+            "y": 206.33680005162262,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 737,
+            "y": 206.90526888348865,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 815,
+            "y": 316.95924536990094,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 109.4965776386789,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 117.53571079223389,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.after",
+      "inputs": [
+        {
+          "wait": 60,
+          "keys": [
+            "right"
+          ]
+        },
+        "dock"
+      ],
+      "expected": {
+        "x": 500,
+        "z": 1,
+        "route": "high"
+      },
+      "photo": "after-action",
+      "step": 39,
+      "frame": 100,
+      "actual": {
+        "x": 500,
+        "z": 1,
+        "route": "high"
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "frame",
+        "x",
+        "z",
+        "cool",
+        "note",
+        "beam",
+        "targets"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 100,
+        "x": 500,
+        "y": 194,
+        "z": 1,
+        "heading": 0,
+        "aim": [
+          820,
+          97
+        ],
+        "cool": 0,
+        "shots": 3,
+        "route": "high",
+        "note": "升空完成，瞄准紫标",
+        "score": 20,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": [
+          1343.8605282209003,
+          6.25987279030835
+        ],
+        "targets": [
+          {
+            "x": 574,
+            "y": 194.21569459898151,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 737,
+            "y": 191.62904928868338,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 815,
+            "y": 299.1369263012778,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 89.83867871592382,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 96.8259304113098,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.high",
+      "inputs": [
+        {
+          "aim": [
+            820,
+            97
+          ]
+        },
+        {
+          "wait": 20,
+          "keys": []
+        },
+        {
+          "aim": [
+            910,
+            106
+          ]
+        }
+      ],
+      "expected": {
+        "phase": "won",
+        "score": 120,
+        "route": "high"
+      },
+      "photo": "final",
+      "step": 42,
+      "frame": 120,
+      "actual": {
+        "phase": "won",
+        "score": 120,
+        "route": "high"
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "phase",
+        "frame",
+        "aim",
+        "cool",
+        "shots",
+        "note",
+        "score",
+        "reason",
+        "beam",
+        "last",
+        "targets"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "won",
+        "frame": 120,
+        "x": 500,
+        "y": 194,
+        "z": 1,
+        "heading": 0,
+        "aim": [
+          910,
+          106
+        ],
+        "cool": 20,
+        "shots": 5,
+        "route": "high",
+        "note": "已拦截最近目标",
+        "score": 120,
+        "reason": "上层奖励 80",
+        "first": "",
+        "beam": 10,
+        "last": [
+          890.3651652023036,
+          110.2143060053592
+        ],
+        "targets": [
+          {
+            "x": 574,
+            "y": 186.56970285634952,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 737,
+            "y": 184.59855438687535,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 815,
+            "y": 293.0022118860192,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 84.84431649174016,
+            "z": 1,
+            "kind": "high",
+            "hp": 0
+          },
+          {
+            "x": 910,
+            "y": 93.17102983945793,
+            "z": 1,
+            "kind": "high",
+            "hp": 0
+          }
+        ]
+      }
+    }
+  ],
+  "first": "R2.near.score",
+  "record": {
+    "start": {
+      "mode": "ranked",
+      "phase": "play",
+      "frame": 0,
+      "x": 260,
+      "y": 194,
+      "z": 0,
+      "heading": 0,
+      "aim": [
+        880,
+        194
+      ],
+      "cool": 0,
+      "shots": 0,
+      "route": "",
+      "note": "",
+      "score": 0,
+      "reason": "",
+      "first": "",
+      "beam": 0,
+      "last": null,
+      "targets": [
+        {
+          "x": 574,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 737,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 815,
+          "y": 304,
+          "z": 0,
+          "kind": "low",
+          "hp": 1
+        },
+        {
+          "x": 820,
+          "y": 97,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        },
+        {
+          "x": 910,
+          "y": 106,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        }
+      ]
+    },
+    "near": {
+      "mode": "ranked",
+      "phase": "play",
+      "frame": 0,
+      "x": 260,
+      "y": 194,
+      "z": 0,
+      "heading": 0,
+      "aim": [
+        940,
+        194
+      ],
+      "cool": 20,
+      "shots": 1,
+      "route": "",
+      "note": "已拦截最近目标",
+      "score": 10,
+      "reason": "",
+      "first": "",
+      "beam": 10,
+      "last": [
+        548,
+        194
+      ],
+      "targets": [
+        {
+          "x": 574,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 0
+        },
+        {
+          "x": 737,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 815,
+          "y": 304,
+          "z": 0,
+          "kind": "low",
+          "hp": 1
+        },
+        {
+          "x": 820,
+          "y": 97,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        },
+        {
+          "x": 910,
+          "y": 106,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        }
+      ]
+    },
+    "win": {
+      "mode": "ranked",
+      "phase": "won",
+      "frame": 40,
+      "x": 260,
+      "y": 194,
+      "z": 0,
+      "heading": 0,
+      "aim": [
+        815,
+        304
+      ],
+      "cool": 20,
+      "shots": 3,
+      "route": "low",
+      "note": "只能领取一条支路的奖励",
+      "score": 60,
+      "reason": "下层奖励 30",
+      "first": "",
+      "beam": 10,
+      "last": [
+        795.2236648615885,
+        300.08036600860316
+      ],
+      "targets": [
+        {
+          "x": 574,
+          "y": 206.33680005162262,
+          "z": 0,
+          "kind": "core",
+          "hp": 0
+        },
+        {
+          "x": 737,
+          "y": 206.90526888348865,
+          "z": 0,
+          "kind": "core",
+          "hp": 0
+        },
+        {
+          "x": 815,
+          "y": 316.95924536990094,
+          "z": 0,
+          "kind": "low",
+          "hp": 0
+        },
+        {
+          "x": 820,
+          "y": 109.4965776386789,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        },
+        {
+          "x": 910,
+          "y": 117.53571079223389,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        }
+      ]
+    },
+    "mistake": {
+      "mode": "ranked",
+      "phase": "play",
+      "frame": 0,
+      "x": 260,
+      "y": 194,
+      "z": 0,
+      "heading": 0,
+      "aim": [
+        940,
+        30
+      ],
+      "cool": 20,
+      "shots": 1,
+      "route": "",
+      "note": "未命中本层目标",
+      "score": 0,
+      "reason": "",
+      "first": "",
+      "beam": 10,
+      "last": [
+        1329.3398835422358,
+        -63.899618971950986
+      ],
+      "targets": [
+        {
+          "x": 574,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 737,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 815,
+          "y": 304,
+          "z": 0,
+          "kind": "low",
+          "hp": 1
+        },
+        {
+          "x": 820,
+          "y": 97,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        },
+        {
+          "x": 910,
+          "y": 106,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        }
+      ]
+    },
+    "lost": {
+      "mode": "ranked",
+      "phase": "lost",
+      "frame": 1800,
+      "x": 260,
+      "y": 194,
+      "z": 0,
+      "heading": 0,
+      "aim": [
+        940,
+        30
+      ],
+      "cool": 0,
+      "shots": 1,
+      "route": "",
+      "note": "未命中本层目标",
+      "score": 0,
+      "reason": "航道关闭",
+      "first": "",
+      "beam": 0,
+      "last": [
+        1329.3398835422358,
+        -63.899618971950986
+      ],
+      "targets": [
+        {
+          "x": 574,
+          "y": 190.17478624775043,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 737,
+          "y": 192.71939926705215,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 815,
+          "y": 305.3150657964071,
+          "z": 0,
+          "kind": "low",
+          "hp": 1
+        },
+        {
+          "x": 820,
+          "y": 100.85830480238948,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        },
+        {
+          "x": 910,
+          "y": 112.2477253714854,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        }
+      ]
+    },
+    "before-action": {
+      "mode": "ranked",
+      "phase": "play",
+      "frame": 20,
+      "x": 260,
+      "y": 194,
+      "z": 0,
+      "heading": 0,
+      "aim": [
+        880,
+        194
+      ],
+      "cool": 20,
+      "shots": 2,
+      "route": "high",
+      "note": "请移到中央圆台",
+      "score": 20,
+      "reason": "",
+      "first": "",
+      "beam": 10,
+      "last": [
+        712.8170662471273,
+        194
+      ],
+      "targets": [
+        {
+          "x": 574,
+          "y": 201.60626454822602,
+          "z": 0,
+          "kind": "core",
+          "hp": 0
+        },
+        {
+          "x": 737,
+          "y": 203.54912116920553,
+          "z": 0,
+          "kind": "core",
+          "hp": 0
+        },
+        {
+          "x": 815,
+          "y": 315.1112844631632,
+          "z": 0,
+          "kind": "low",
+          "hp": 1
+        },
+        {
+          "x": 820,
+          "y": 109.23047590926033,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        },
+        {
+          "x": 910,
+          "y": 118.86207687635384,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        }
+      ]
+    },
+    "after-action": {
+      "mode": "ranked",
+      "phase": "play",
+      "frame": 100,
+      "x": 500,
+      "y": 194,
+      "z": 1,
+      "heading": 0,
+      "aim": [
+        820,
+        97
+      ],
+      "cool": 0,
+      "shots": 3,
+      "route": "high",
+      "note": "升空完成，瞄准紫标",
+      "score": 20,
+      "reason": "",
+      "first": "",
+      "beam": 0,
+      "last": [
+        1343.8605282209003,
+        6.25987279030835
+      ],
+      "targets": [
+        {
+          "x": 574,
+          "y": 194.21569459898151,
+          "z": 0,
+          "kind": "core",
+          "hp": 0
+        },
+        {
+          "x": 737,
+          "y": 191.62904928868338,
+          "z": 0,
+          "kind": "core",
+          "hp": 0
+        },
+        {
+          "x": 815,
+          "y": 299.1369263012778,
+          "z": 0,
+          "kind": "low",
+          "hp": 1
+        },
+        {
+          "x": 820,
+          "y": 89.83867871592382,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        },
+        {
+          "x": 910,
+          "y": 96.8259304113098,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        }
+      ]
+    },
+    "final": {
+      "mode": "ranked",
+      "phase": "won",
+      "frame": 120,
+      "x": 500,
+      "y": 194,
+      "z": 1,
+      "heading": 0,
+      "aim": [
+        910,
+        106
+      ],
+      "cool": 20,
+      "shots": 5,
+      "route": "high",
+      "note": "已拦截最近目标",
+      "score": 120,
+      "reason": "上层奖励 80",
+      "first": "",
+      "beam": 10,
+      "last": [
+        890.3651652023036,
+        110.2143060053592
+      ],
+      "targets": [
+        {
+          "x": 574,
+          "y": 186.56970285634952,
+          "z": 0,
+          "kind": "core",
+          "hp": 0
+        },
+        {
+          "x": 737,
+          "y": 184.59855438687535,
+          "z": 0,
+          "kind": "core",
+          "hp": 0
+        },
+        {
+          "x": 815,
+          "y": 293.0022118860192,
+          "z": 0,
+          "kind": "low",
+          "hp": 1
+        },
+        {
+          "x": 820,
+          "y": 84.84431649174016,
+          "z": 1,
+          "kind": "high",
+          "hp": 0
+        },
+        {
+          "x": 910,
+          "y": 93.17102983945793,
+          "z": 1,
+          "kind": "high",
+          "hp": 0
+        }
+      ]
+    },
+    "diff": {
+      "frame": [
+        20,
+        100
+      ],
+      "x": [
+        260,
+        500
+      ],
+      "z": [
+        0,
+        1
+      ],
+      "aim": [
+        [
+          880,
+          194
+        ],
+        [
+          820,
+          97
+        ]
+      ],
+      "cool": [
+        20,
+        0
+      ],
+      "shots": [
+        2,
+        3
+      ],
+      "note": [
+        "请移到中央圆台",
+        "升空完成，瞄准紫标"
+      ],
+      "beam": [
+        10,
+        0
+      ],
+      "last": [
+        [
+          712.8170662471273,
+          194
+        ],
+        [
+          1343.8605282209003,
+          6.25987279030835
+        ]
+      ],
+      "targets": [
+        [
+          {
+            "x": 574,
+            "y": 201.60626454822602,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 737,
+            "y": 203.54912116920553,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 815,
+            "y": 315.1112844631632,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 109.23047590926033,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 118.86207687635384,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ],
+        [
+          {
+            "x": 574,
+            "y": 194.21569459898151,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 737,
+            "y": 191.62904928868338,
+            "z": 0,
+            "kind": "core",
+            "hp": 0
+          },
+          {
+            "x": 815,
+            "y": 299.1369263012778,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 89.83867871592382,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 96.8259304113098,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      ]
+    }
+  }
+}

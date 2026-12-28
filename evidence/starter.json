@@ -1,0 +1,2105 @@
+{
+  "target": "starter",
+  "bad": false,
+  "version": "ORBITAL LANTERNS 1.0.0",
+  "checks": [
+    {
+      "id": "R1.start",
+      "inputs": [
+        "ranked"
+      ],
+      "expected": {
+        "score": 0,
+        "frame": 0,
+        "z": 0,
+        "route": ""
+      },
+      "photo": "start",
+      "step": 1,
+      "frame": 0,
+      "actual": {
+        "score": 0,
+        "frame": 0,
+        "z": 0,
+        "route": ""
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "mode"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R2.locked",
+      "inputs": [
+        "high",
+        "dock"
+      ],
+      "expected": {
+        "route": "",
+        "z": 0
+      },
+      "photo": "",
+      "step": 3,
+      "frame": 0,
+      "actual": {
+        "route": "",
+        "z": 0
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · dock",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R2.near",
+      "inputs": [
+        {
+          "aim": [
+            940,
+            194
+          ]
+        }
+      ],
+      "expected": {
+        "targets.0.hp": 0,
+        "targets.1.hp": 1,
+        "score": 10,
+        "shots": 1
+      },
+      "photo": "near",
+      "step": 4,
+      "frame": 0,
+      "actual": {
+        "targets.0.hp": 1,
+        "targets.1.hp": 1,
+        "score": 0,
+        "shots": 0
+      },
+      "ok": false,
+      "fields": [
+        "targets.0.hp",
+        "score",
+        "shots"
+      ],
+      "changes": [
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · 瞄准",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R2.cooldown",
+      "inputs": [
+        "fire",
+        {
+          "wait": 19,
+          "keys": []
+        },
+        "fire"
+      ],
+      "expected": {
+        "shots": 1,
+        "cool": 1
+      },
+      "photo": "",
+      "step": 7,
+      "frame": 0,
+      "actual": {
+        "shots": 0,
+        "cool": 0
+      },
+      "ok": false,
+      "fields": [
+        "shots",
+        "cool"
+      ],
+      "changes": [
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · fire",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R2.next",
+      "inputs": [
+        {
+          "wait": 1,
+          "keys": []
+        },
+        "fire"
+      ],
+      "expected": {
+        "shots": 2,
+        "score": 20,
+        "targets.1.hp": 0
+      },
+      "photo": "",
+      "step": 9,
+      "frame": 0,
+      "actual": {
+        "shots": 0,
+        "score": 0,
+        "targets.1.hp": 1
+      },
+      "ok": false,
+      "fields": [
+        "shots",
+        "score",
+        "targets.1.hp"
+      ],
+      "changes": [],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · fire",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.choose",
+      "inputs": [
+        "low",
+        "high"
+      ],
+      "expected": {
+        "route": "low",
+        "z": 0
+      },
+      "photo": "",
+      "step": 11,
+      "frame": 0,
+      "actual": {
+        "route": "",
+        "z": 0
+      },
+      "ok": false,
+      "fields": [
+        "route"
+      ],
+      "changes": [
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · high",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.low",
+      "inputs": [
+        {
+          "wait": 20,
+          "keys": []
+        },
+        {
+          "aim": [
+            815,
+            304
+          ]
+        }
+      ],
+      "expected": {
+        "phase": "won",
+        "score": 60,
+        "route": "low"
+      },
+      "photo": "win",
+      "step": 13,
+      "frame": 0,
+      "actual": {
+        "phase": "play",
+        "score": 0,
+        "route": ""
+      },
+      "ok": false,
+      "fields": [
+        "phase",
+        "score",
+        "route"
+      ],
+      "changes": [
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · 瞄准",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.exclusive",
+      "inputs": [
+        "high",
+        "fire",
+        {
+          "wait": 99,
+          "keys": []
+        }
+      ],
+      "expected": {
+        "score": 60,
+        "route": "low",
+        "phase": "won"
+      },
+      "photo": "",
+      "step": 16,
+      "frame": 0,
+      "actual": {
+        "score": 0,
+        "route": "",
+        "phase": "play"
+      },
+      "ok": false,
+      "fields": [
+        "score",
+        "route",
+        "phase"
+      ],
+      "changes": [
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · fire",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R2.miss",
+      "inputs": [
+        "ranked",
+        {
+          "aim": [
+            940,
+            30
+          ]
+        }
+      ],
+      "expected": {
+        "shots": 1,
+        "score": 0,
+        "targets.0.hp": 1
+      },
+      "photo": "mistake",
+      "step": 18,
+      "frame": 0,
+      "actual": {
+        "shots": 0,
+        "score": 0,
+        "targets.0.hp": 1
+      },
+      "ok": false,
+      "fields": [
+        "shots"
+      ],
+      "changes": [
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · 瞄准",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.pause",
+      "inputs": [
+        "pause",
+        {
+          "wait": 99,
+          "keys": []
+        },
+        "fire"
+      ],
+      "expected": {
+        "frame": 0,
+        "shots": 1
+      },
+      "photo": "",
+      "step": 21,
+      "frame": 0,
+      "actual": {
+        "frame": 0,
+        "shots": 0
+      },
+      "ok": false,
+      "fields": [
+        "shots"
+      ],
+      "changes": [
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · fire",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.resume",
+      "inputs": [
+        "pause",
+        {
+          "wait": 1,
+          "keys": []
+        }
+      ],
+      "expected": {
+        "frame": 1
+      },
+      "photo": "",
+      "step": 23,
+      "frame": 0,
+      "actual": {
+        "frame": 0
+      },
+      "ok": false,
+      "fields": [
+        "frame"
+      ],
+      "changes": [
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · pause",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.failure",
+      "inputs": [
+        {
+          "wait": 1799,
+          "keys": []
+        }
+      ],
+      "expected": {
+        "phase": "lost"
+      },
+      "photo": "lost",
+      "step": 24,
+      "frame": 0,
+      "actual": {
+        "phase": "play"
+      },
+      "ok": false,
+      "fields": [
+        "phase"
+      ],
+      "changes": [],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · pause",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.retry0",
+      "inputs": [
+        "retry"
+      ],
+      "expected": {
+        "frame": 0,
+        "x": 260,
+        "score": 0,
+        "phase": "play",
+        "shots": 0
+      },
+      "photo": "",
+      "step": 25,
+      "frame": 0,
+      "actual": {
+        "frame": 0,
+        "x": 260,
+        "score": 0,
+        "phase": "play",
+        "shots": 0
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · retry",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.retry1",
+      "inputs": [
+        {
+          "wait": 1800,
+          "keys": []
+        },
+        "retry"
+      ],
+      "expected": {
+        "frame": 0,
+        "x": 260,
+        "score": 0,
+        "phase": "play",
+        "shots": 0
+      },
+      "photo": "",
+      "step": 27,
+      "frame": 0,
+      "actual": {
+        "frame": 0,
+        "x": 260,
+        "score": 0,
+        "phase": "play",
+        "shots": 0
+      },
+      "ok": true,
+      "fields": [],
+      "changes": [],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · retry",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.before",
+      "inputs": [
+        "ranked",
+        "ranked",
+        "fire",
+        {
+          "wait": 20,
+          "keys": []
+        },
+        "fire",
+        "high",
+        "low",
+        "dock"
+      ],
+      "expected": {
+        "score": 20,
+        "route": "high",
+        "z": 0
+      },
+      "photo": "before-action",
+      "step": 35,
+      "frame": 0,
+      "actual": {
+        "score": 0,
+        "route": "",
+        "z": 0
+      },
+      "ok": false,
+      "fields": [
+        "score",
+        "route"
+      ],
+      "changes": [
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · dock",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.layer",
+      "inputs": [
+        {
+          "wait": 20,
+          "keys": []
+        },
+        {
+          "aim": [
+            820,
+            97
+          ]
+        }
+      ],
+      "expected": {
+        "score": 20,
+        "targets.3.hp": 1
+      },
+      "photo": "",
+      "step": 37,
+      "frame": 0,
+      "actual": {
+        "score": 0,
+        "targets.3.hp": 1
+      },
+      "ok": false,
+      "fields": [
+        "score"
+      ],
+      "changes": [
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 260,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · 瞄准",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.after",
+      "inputs": [
+        {
+          "wait": 60,
+          "keys": [
+            "right"
+          ]
+        },
+        "dock"
+      ],
+      "expected": {
+        "x": 500,
+        "z": 1,
+        "route": "high"
+      },
+      "photo": "after-action",
+      "step": 39,
+      "frame": 0,
+      "actual": {
+        "x": 440,
+        "z": 0,
+        "route": ""
+      },
+      "ok": false,
+      "fields": [
+        "x",
+        "z",
+        "route"
+      ],
+      "changes": [
+        "x",
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 440,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · dock",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3.high",
+      "inputs": [
+        {
+          "aim": [
+            820,
+            97
+          ]
+        },
+        {
+          "wait": 20,
+          "keys": []
+        },
+        {
+          "aim": [
+            910,
+            106
+          ]
+        }
+      ],
+      "expected": {
+        "phase": "won",
+        "score": 120,
+        "route": "high"
+      },
+      "photo": "final",
+      "step": 42,
+      "frame": 0,
+      "actual": {
+        "phase": "play",
+        "score": 0,
+        "route": ""
+      },
+      "ok": false,
+      "fields": [
+        "phase",
+        "score",
+        "route"
+      ],
+      "changes": [
+        "note"
+      ],
+      "state": {
+        "mode": "ranked",
+        "phase": "play",
+        "frame": 0,
+        "x": 440,
+        "y": 194,
+        "z": 0,
+        "heading": 0,
+        "aim": [
+          880,
+          194
+        ],
+        "cool": 0,
+        "shots": 0,
+        "route": "",
+        "note": "输入已接收 · 瞄准",
+        "score": 0,
+        "reason": "",
+        "first": "",
+        "beam": 0,
+        "last": null,
+        "targets": [
+          {
+            "x": 574,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 737,
+            "y": 194,
+            "z": 0,
+            "kind": "core",
+            "hp": 1
+          },
+          {
+            "x": 815,
+            "y": 304,
+            "z": 0,
+            "kind": "low",
+            "hp": 1
+          },
+          {
+            "x": 820,
+            "y": 97,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          },
+          {
+            "x": 910,
+            "y": 106,
+            "z": 1,
+            "kind": "high",
+            "hp": 1
+          }
+        ]
+      }
+    }
+  ],
+  "first": "R2.near.targets.0.hp",
+  "record": {
+    "start": {
+      "mode": "ranked",
+      "phase": "play",
+      "frame": 0,
+      "x": 260,
+      "y": 194,
+      "z": 0,
+      "heading": 0,
+      "aim": [
+        880,
+        194
+      ],
+      "cool": 0,
+      "shots": 0,
+      "route": "",
+      "note": "",
+      "score": 0,
+      "reason": "",
+      "first": "",
+      "beam": 0,
+      "last": null,
+      "targets": [
+        {
+          "x": 574,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 737,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 815,
+          "y": 304,
+          "z": 0,
+          "kind": "low",
+          "hp": 1
+        },
+        {
+          "x": 820,
+          "y": 97,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        },
+        {
+          "x": 910,
+          "y": 106,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        }
+      ]
+    },
+    "near": {
+      "mode": "ranked",
+      "phase": "play",
+      "frame": 0,
+      "x": 260,
+      "y": 194,
+      "z": 0,
+      "heading": 0,
+      "aim": [
+        880,
+        194
+      ],
+      "cool": 0,
+      "shots": 0,
+      "route": "",
+      "note": "输入已接收 · 瞄准",
+      "score": 0,
+      "reason": "",
+      "first": "",
+      "beam": 0,
+      "last": null,
+      "targets": [
+        {
+          "x": 574,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 737,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 815,
+          "y": 304,
+          "z": 0,
+          "kind": "low",
+          "hp": 1
+        },
+        {
+          "x": 820,
+          "y": 97,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        },
+        {
+          "x": 910,
+          "y": 106,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        }
+      ]
+    },
+    "win": {
+      "mode": "ranked",
+      "phase": "play",
+      "frame": 0,
+      "x": 260,
+      "y": 194,
+      "z": 0,
+      "heading": 0,
+      "aim": [
+        880,
+        194
+      ],
+      "cool": 0,
+      "shots": 0,
+      "route": "",
+      "note": "输入已接收 · 瞄准",
+      "score": 0,
+      "reason": "",
+      "first": "",
+      "beam": 0,
+      "last": null,
+      "targets": [
+        {
+          "x": 574,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 737,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 815,
+          "y": 304,
+          "z": 0,
+          "kind": "low",
+          "hp": 1
+        },
+        {
+          "x": 820,
+          "y": 97,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        },
+        {
+          "x": 910,
+          "y": 106,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        }
+      ]
+    },
+    "mistake": {
+      "mode": "ranked",
+      "phase": "play",
+      "frame": 0,
+      "x": 260,
+      "y": 194,
+      "z": 0,
+      "heading": 0,
+      "aim": [
+        880,
+        194
+      ],
+      "cool": 0,
+      "shots": 0,
+      "route": "",
+      "note": "输入已接收 · 瞄准",
+      "score": 0,
+      "reason": "",
+      "first": "",
+      "beam": 0,
+      "last": null,
+      "targets": [
+        {
+          "x": 574,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 737,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 815,
+          "y": 304,
+          "z": 0,
+          "kind": "low",
+          "hp": 1
+        },
+        {
+          "x": 820,
+          "y": 97,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        },
+        {
+          "x": 910,
+          "y": 106,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        }
+      ]
+    },
+    "lost": {
+      "mode": "ranked",
+      "phase": "play",
+      "frame": 0,
+      "x": 260,
+      "y": 194,
+      "z": 0,
+      "heading": 0,
+      "aim": [
+        880,
+        194
+      ],
+      "cool": 0,
+      "shots": 0,
+      "route": "",
+      "note": "输入已接收 · pause",
+      "score": 0,
+      "reason": "",
+      "first": "",
+      "beam": 0,
+      "last": null,
+      "targets": [
+        {
+          "x": 574,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 737,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 815,
+          "y": 304,
+          "z": 0,
+          "kind": "low",
+          "hp": 1
+        },
+        {
+          "x": 820,
+          "y": 97,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        },
+        {
+          "x": 910,
+          "y": 106,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        }
+      ]
+    },
+    "before-action": {
+      "mode": "ranked",
+      "phase": "play",
+      "frame": 0,
+      "x": 260,
+      "y": 194,
+      "z": 0,
+      "heading": 0,
+      "aim": [
+        880,
+        194
+      ],
+      "cool": 0,
+      "shots": 0,
+      "route": "",
+      "note": "输入已接收 · dock",
+      "score": 0,
+      "reason": "",
+      "first": "",
+      "beam": 0,
+      "last": null,
+      "targets": [
+        {
+          "x": 574,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 737,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 815,
+          "y": 304,
+          "z": 0,
+          "kind": "low",
+          "hp": 1
+        },
+        {
+          "x": 820,
+          "y": 97,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        },
+        {
+          "x": 910,
+          "y": 106,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        }
+      ]
+    },
+    "after-action": {
+      "mode": "ranked",
+      "phase": "play",
+      "frame": 0,
+      "x": 440,
+      "y": 194,
+      "z": 0,
+      "heading": 0,
+      "aim": [
+        880,
+        194
+      ],
+      "cool": 0,
+      "shots": 0,
+      "route": "",
+      "note": "输入已接收 · dock",
+      "score": 0,
+      "reason": "",
+      "first": "",
+      "beam": 0,
+      "last": null,
+      "targets": [
+        {
+          "x": 574,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 737,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 815,
+          "y": 304,
+          "z": 0,
+          "kind": "low",
+          "hp": 1
+        },
+        {
+          "x": 820,
+          "y": 97,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        },
+        {
+          "x": 910,
+          "y": 106,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        }
+      ]
+    },
+    "final": {
+      "mode": "ranked",
+      "phase": "play",
+      "frame": 0,
+      "x": 440,
+      "y": 194,
+      "z": 0,
+      "heading": 0,
+      "aim": [
+        880,
+        194
+      ],
+      "cool": 0,
+      "shots": 0,
+      "route": "",
+      "note": "输入已接收 · 瞄准",
+      "score": 0,
+      "reason": "",
+      "first": "",
+      "beam": 0,
+      "last": null,
+      "targets": [
+        {
+          "x": 574,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 737,
+          "y": 194,
+          "z": 0,
+          "kind": "core",
+          "hp": 1
+        },
+        {
+          "x": 815,
+          "y": 304,
+          "z": 0,
+          "kind": "low",
+          "hp": 1
+        },
+        {
+          "x": 820,
+          "y": 97,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        },
+        {
+          "x": 910,
+          "y": 106,
+          "z": 1,
+          "kind": "high",
+          "hp": 1
+        }
+      ]
+    },
+    "diff": {
+      "x": [
+        260,
+        440
+      ]
+    }
+  }
+}

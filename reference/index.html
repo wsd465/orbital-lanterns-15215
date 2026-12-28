@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>星港巡灯艇 · 岔路选择</title><link rel="stylesheet" href="shell.css">
+<body style="--a:#82e3ff"><main><header><div><small>ORBITAL LANTERNS   /   THREE.JS　01</small><h1>星港巡灯艇 · 岔路选择</h1></div><nav><button data-k="lesson">巡航教学</button><button data-k="ranked">正式出航</button><button data-k="retry">重试</button><button data-k="pause">暂停 P</button></nav></header>
+<section><div class="rail"><span id="strip"></span><span id="meter"></span></div>
+<div class="world"><canvas id="gameCanvas" width="1056" height="388"></canvas><div id="banner" hidden></div></div>
+<footer><span id="feedback" role="status"></span><button id="audio">声效 关</button></footer></section>
+<div id="tools"><button data-k="dock">升降台 E</button><button data-k="low">下层支路 1</button><button data-k="high">上层支路 2</button><button data-k="fire">开火 空格</button></div><div id="help">方向键航行，鼠标瞄准点击射击。先击落两只金标，选一条航线清除余标。上层要先在中央升降台按 E。　R 重开</div></main>
+<script src="../assets/level.js"></script><script src="model.js"></script><script src="common.js"></script><script type="module" src="view.mjs"></script></body></html>

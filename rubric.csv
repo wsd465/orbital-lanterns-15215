@@ -1,0 +1,6 @@
+﻿需求编号,任务和通过条件,实测与对应测试,证据,达标
+R1,R1 题目完整性：核对需求编号、起始工程入口、素材清单、运行环境和参考成品。分别打开两份入口，起始版可操作且留有待实现机制，参考版可完整结算。任一缺失即失败。,全通过 R1.start,evidence/reference.json + evidence/starter.png,1
+R2,R2 核心玩法：从题面给定的关卡快照按帧注入预设输入，核对“一次穿过两个目标只命中近处一个，冷却时不重复发射”。对照操作只改变一个触发条件，误判或漏判均不通过。,"全通过 R2.locked, R2.near, R2.cooldown, R2.next, R2.miss",evidence/reference.json + evidence/near.png,1
+R3,R3 变体与回归：重载关卡后复核“选择支路后另一支的奖励不能一起结算”。失败重试和重新开始各执行两次，确认进度、积分与输入缓冲回到相应起点。,"全通过 R3.choose, R3.low, R3.exclusive, R3.pause, R3.resume, R3.failure, R3.retry0, R3.retry1, R3.before, R3.layer, R3.after, R3.high",evidence/reference.json + evidence/final.png,1
+R4,R4 证据：可执行测试和 Agent 试玩各保留同一需求号、版本、操作、预期和实得状态、截图与判定。用试玩说明和评分表逐条重走，任何必测路径无法复现均须修复。另附设计调整前后对比和试玩建议。,录像覆盖失败重试和两条航线，到达 60 和 120 分,evidence/play.json + evidence/run.mp4,1
+R5,R5 来源：逐项比对文件清单与授权附件，说明引擎、素材及代码来源和可用范围，不清楚的项目替换后再交。,本地引擎模块和许可已清点,SOURCES.csv + licenses/Three.txt,1

@@ -1,0 +1,19 @@
+﻿需求编号,初始局面,输入,预期,实测,证据文件,通过标志
+R1.start,新载入,"[""ranked""]","{""score"":0,""frame"":0,""z"":0,""route"":""""}","{""score"":0,""frame"":0,""z"":0,""route"":""""}",evidence/reference.json + evidence/start.png,是
+R2.locked,R1.start 后的 state,"[""high"",""dock""]","{""route"":"""",""z"":0}","{""route"":"""",""z"":0}",evidence/reference.json,是
+R2.near,R2.locked 后的 state,"[{""aim"":[940,194]}]","{""targets.0.hp"":0,""targets.1.hp"":1,""score"":10,""shots"":1}","{""targets.0.hp"":0,""targets.1.hp"":1,""score"":10,""shots"":1}",evidence/reference.json + evidence/near.png,是
+R2.cooldown,R2.near 后的 state,"[""fire"",{""wait"":19,""keys"":[]},""fire""]","{""shots"":1,""cool"":1}","{""shots"":1,""cool"":1}",evidence/reference.json,是
+R2.next,R2.cooldown 后的 state,"[{""wait"":1,""keys"":[]},""fire""]","{""shots"":2,""score"":20,""targets.1.hp"":0}","{""shots"":2,""score"":20,""targets.1.hp"":0}",evidence/reference.json,是
+R3.choose,R2.next 后的 state,"[""low"",""high""]","{""route"":""low"",""z"":0}","{""route"":""low"",""z"":0}",evidence/reference.json,是
+R3.low,R3.choose 后的 state,"[{""wait"":20,""keys"":[]},{""aim"":[815,304]}]","{""phase"":""won"",""score"":60,""route"":""low""}","{""phase"":""won"",""score"":60,""route"":""low""}",evidence/reference.json + evidence/win.png,是
+R3.exclusive,R3.low 后的 state,"[""high"",""fire"",{""wait"":99,""keys"":[]}]","{""score"":60,""route"":""low"",""phase"":""won""}","{""score"":60,""route"":""low"",""phase"":""won""}",evidence/reference.json,是
+R2.miss,R3.exclusive 后的 state,"[""ranked"",{""aim"":[940,30]}]","{""shots"":1,""score"":0,""targets.0.hp"":1}","{""shots"":1,""score"":0,""targets.0.hp"":1}",evidence/reference.json + evidence/mistake.png,是
+R3.pause,R2.miss 后的 state,"[""pause"",{""wait"":99,""keys"":[]},""fire""]","{""frame"":0,""shots"":1}","{""frame"":0,""shots"":1}",evidence/reference.json,是
+R3.resume,R3.pause 后的 state,"[""pause"",{""wait"":1,""keys"":[]}]","{""frame"":1}","{""frame"":1}",evidence/reference.json,是
+R3.failure,R3.resume 后的 state,"[{""wait"":1799,""keys"":[]}]","{""phase"":""lost""}","{""phase"":""lost""}",evidence/reference.json + evidence/lost.png,是
+R3.retry0,R3.failure 后的 state,"[""retry""]","{""frame"":0,""x"":260,""score"":0,""phase"":""play"",""shots"":0}","{""frame"":0,""x"":260,""score"":0,""phase"":""play"",""shots"":0}",evidence/reference.json,是
+R3.retry1,R3.retry0 后的 state,"[{""wait"":1800,""keys"":[]},""retry""]","{""frame"":0,""x"":260,""score"":0,""phase"":""play"",""shots"":0}","{""frame"":0,""x"":260,""score"":0,""phase"":""play"",""shots"":0}",evidence/reference.json,是
+R3.before,R3.retry1 后的 state,"[""ranked"",""ranked"",""fire"",{""wait"":20,""keys"":[]},""fire"",""high"",""low"",""dock""]","{""score"":20,""route"":""high"",""z"":0}","{""score"":20,""route"":""high"",""z"":0}",evidence/reference.json + evidence/before-action.png,是
+R3.layer,R3.before 后的 state,"[{""wait"":20,""keys"":[]},{""aim"":[820,97]}]","{""score"":20,""targets.3.hp"":1}","{""score"":20,""targets.3.hp"":1}",evidence/reference.json,是
+R3.after,R3.layer 后的 state,"[{""wait"":60,""keys"":[""right""]},""dock""]","{""x"":500,""z"":1,""route"":""high""}","{""x"":500,""z"":1,""route"":""high""}",evidence/reference.json + evidence/after-action.png,是
+R3.high,R3.after 后的 state,"[{""aim"":[820,97]},{""wait"":20,""keys"":[]},{""aim"":[910,106]}]","{""phase"":""won"",""score"":120,""route"":""high""}","{""phase"":""won"",""score"":120,""route"":""high""}",evidence/reference.json + evidence/final.png,是
